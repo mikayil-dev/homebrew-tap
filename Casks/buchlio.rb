@@ -1,6 +1,6 @@
 cask "buchlio" do
-  version "2.0.0"
-  sha256 "dee37fb94eaa911826b266216e183203931437f192381f4698c2b48d2f286321"
+  version "2.1.0"
+  sha256 "d3730a83795bcf110619555480bf390009fb0b25f90261a5765bdc2b1e6faf80"
 
   url "https://buchlio.de/updates/Buchlio-#{version}-macOS.dmg"
   name "Buchlio"
